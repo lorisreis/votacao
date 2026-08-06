@@ -154,16 +154,17 @@
     gap:14px;
   }
   .rules li{
-    display:flex;
-    gap:14px;
-    align-items:baseline;
+    position:relative;
+    padding-left:34px;
   }
   .rules li b{
+    position:absolute;
+    left:0;
+    top:0;
     font-family:'Fraunces', serif;
     font-weight:600;
     color:var(--teal);
     font-size:15px;
-    flex-shrink:0;
     width:20px;
   }
 
@@ -380,7 +381,7 @@
       margin:-36px 16px 0;
       padding:22px 20px;
     }
-    .rules li{gap:10px;}
+    .rules li{padding-left:30px;}
     .rules li b{width:17px;font-size:14px;}
     .section-wrap{padding:52px 0;}
     section.ballot{padding:0 18px;}
